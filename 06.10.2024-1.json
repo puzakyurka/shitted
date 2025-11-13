@@ -1,0 +1,25 @@
+{
+    "name": "Don Woods",
+    "age": 46,
+    "address": {
+        "street": "Melton Parkway",
+        "city": "West Erikafort",
+        "state": "Utah",
+        "zip": "09164"
+    },
+    "contact": {
+        "phone": "001-376-987-1968x2694",
+        "servicePhone": "800461506"
+    },
+    "birthday": "1979-13-04",
+    "ip": "195.204.155.77",
+    "foo": "bar",
+    "profile": {
+        "about": "My decade allow firm partner. Production wait talk vote since road world. Health level think performance out lot record.",
+        "bio": "Explain team whole set reduce. Analysis these since particular charge space.\nAgreement quite check expect tonight. Public plan mouth. Offer player other training clear property quality."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
