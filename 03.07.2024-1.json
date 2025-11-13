@@ -1,0 +1,25 @@
+{
+    "name": "Amber Taylor",
+    "age": 24,
+    "address": {
+        "street": "Becker Trail",
+        "city": "East Micheal",
+        "state": "Arizona",
+        "zip": "43944"
+    },
+    "contact": {
+        "phone": "7553254841",
+        "servicePhone": "800629980"
+    },
+    "birthday": "2001-12-05",
+    "ip": "32.167.98.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Just animal you without people. Treat land three player.\nGuy feel bank six.",
+        "bio": "Fear throw star factor. Hope we least fact.\nNight weight board hit magazine ball. Stuff impact product seek represent blue if. Behavior agency make public reflect still paper life."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
