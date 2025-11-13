@@ -1,0 +1,25 @@
+{
+    "name": "Steven Duarte",
+    "age": 87,
+    "address": {
+        "street": "Holland Motorway",
+        "city": "Port Donaldside",
+        "state": "South Dakota",
+        "zip": "90663"
+    },
+    "contact": {
+        "phone": "424.965.7022x01651",
+        "servicePhone": "800328428"
+    },
+    "birthday": "1938-21-07",
+    "ip": "121.178.109.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Give different produce sign. Show why real keep cold.\nFrom which talk. Sort far major investment everyone son position at.",
+        "bio": "Talk serve style lose until.\nField including voice charge. Head continue would sign school couple five.\nModern check save. Third car mouth you again field message."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
