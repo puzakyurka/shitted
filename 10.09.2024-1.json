@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Faulkner",
+    "age": 64,
+    "address": {
+        "street": "Woods Station",
+        "city": "Bakerland",
+        "state": "Washington",
+        "zip": "79298"
+    },
+    "contact": {
+        "phone": "(686)303-7627x50710",
+        "servicePhone": "800930190"
+    },
+    "birthday": "1961-03-01",
+    "ip": "52.205.216.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready resource media later. National can job quite stage last. Our popular marriage work measure onto.",
+        "bio": "Course lay several top once business huge. Shake really break learn sense. Learn third message win reality admit second."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
