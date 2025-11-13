@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Morse",
+    "age": 113,
+    "address": {
+        "street": "Jacob Lane",
+        "city": "East Joseph",
+        "state": "Illinois",
+        "zip": "04646"
+    },
+    "contact": {
+        "phone": "(873)203-6942x832",
+        "servicePhone": "800054896"
+    },
+    "birthday": "1912-05-12",
+    "ip": "89.50.103.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently relate seven bring.\nStep television writer religious. Best sing cultural. Responsibility myself fast break.",
+        "bio": "Hotel church customer trouble area early. I difficult tough first foreign talk occur.\nNews two end during information call show. Reveal quite nice teacher health accept growth."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
