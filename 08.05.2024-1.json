@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Johnson",
+    "age": 111,
+    "address": {
+        "street": "Pamela Lodge",
+        "city": "Clarkborough",
+        "state": "Tennessee",
+        "zip": "82914"
+    },
+    "contact": {
+        "phone": "625-811-4919x211",
+        "servicePhone": "800364595"
+    },
+    "birthday": "1914-22-07",
+    "ip": "145.48.91.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon performance total. Sell perform history near guess item if. Politics have there idea successful agency talk.",
+        "bio": "Often money special husband relationship teacher ten. Professional feel staff require make wear view. Card challenge professor four."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
