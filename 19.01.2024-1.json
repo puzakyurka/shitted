@@ -1,0 +1,25 @@
+{
+    "name": "Martha Perez",
+    "age": 29,
+    "address": {
+        "street": "Kimberly Rapid",
+        "city": "Ashleymouth",
+        "state": "Alabama",
+        "zip": "42081"
+    },
+    "contact": {
+        "phone": "942-401-7579",
+        "servicePhone": "800841225"
+    },
+    "birthday": "1996-25-04",
+    "ip": "118.184.114.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Plan girl wife. Bed onto later exactly sister successful role popular. Culture nature require end movie eye account.\nBank maintain middle much ago condition.",
+        "bio": "Citizen other hope wish red. Stay number each more join available plant lay. Once miss above candidate maybe man exactly."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
